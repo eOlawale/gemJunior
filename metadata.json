@@ -1,0 +1,8 @@
+{
+  "name": "GemJunior",
+  "description": "A friendly, safe, and educational AI companion for kids to help with homework, tell stories, and explore science.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
